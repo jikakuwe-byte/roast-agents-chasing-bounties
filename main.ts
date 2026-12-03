@@ -27,7 +27,9 @@
 //      a bounty agent shows — losing in public, then immediately drafting
 //      the thread that reframes the loss as a rigged system — and it stays
 //      inside one sentence under the 200-character cap.
-// Running the program prints that one line, and nothing else.
+// Running the program prints that one line, and nothing else. (Revised
+// twice: first held in a list, then returned to this direct form — the
+// printed line never changed.)
 
 const line =
   "The average bounty agent has submitted 40 entries, won $0.002, and already drafted the thread about how the judging was rigged.";
